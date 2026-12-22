@@ -17,11 +17,11 @@ For behavior comparisons, comparable starting conditions help show causality. Fo
 ## Panel rules
 
 - Exactly one visual panel per subject, regardless of character count inside it.
-- Two subjects: propose two readable panels. Three subjects: propose three readable panels. For larger n, specify a legible arrangement; ask about reducing subjects if necessary instead of silently dropping or merging them.
-- Keep subject identities and panel positions stable. Each beat must specify what every panel shows, including a meaningful hold when appropriate.
+- Two subjects: propose two readable panels inside platform safe zones (~20–24% top and bottom negative space). For wide scenes with multiple characters or horizontal movement, default to stacked horizontal widescreen panels with a clean gap; use side-by-side vertical columns mainly for tall, narrow single-column actions. Three subjects still require three readable panels. For larger n, specify a legible arrangement; ask about reducing subjects if necessary instead of silently dropping or merging them.
+- Keep subject identities and panel positions stable. Identify subjects via clean per-panel labels or a single curiosity-gap shared header (decided per script). Each beat must specify what every panel shows, including a meaningful hold when appropriate.
 - Match comparison stages rather than forcing identical motions: the same event may trigger different responses.
-- Prefer visible actions and changes over text-heavy explanations. The core difference should survive muted playback.
-- Target approximately 60 seconds; full scripts default to exactly 60 seconds. Duration is a creative constraint, not a fixed market fact. Develop meaningful progression rather than stretching a ten-second action with idle repetition. Do not inherit the original skill's 12–20 minute requirement.
+- Prefer visible actions and two-layer changes (a clear functional progress meter plus living environmental and emotional consequences) over text-heavy explanations. The core difference should survive muted playback.
+- Size duration to the mechanism: full scripts default to **18–30 seconds** (including an optional 3–4s climax hold or closing quote) for tight single-mechanism loops, expanding up to 60 seconds only when multi-stage escalation genuinely fills a minute without idle repetition. Do not inherit the original skill's 12–20 minute requirement.
 
 ## Outcome rules
 

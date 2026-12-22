@@ -1,163 +1,180 @@
-# Full visual script: approximately one minute
+# Full visual script: production-ready short-form specification
 
 Read this reference after the user chooses an idea for scripting, or explicitly requests a script for a specific supplied premise. Never generate example scripts or detailed beat sequences on initial idea-only invocation. Write the script and its text-file export entirely in English unless the user explicitly requests another language.
 
 ## Deliverable and boundaries
 
-Write a complete, production-ready visual script, not a narration draft or a few broad scene summaries. Default to exactly 60 seconds in a 9:16 canvas. Adapt duration or aspect ratio only when requested. The script contains no voiceover, spoken dialogue, speech-like vocal effects, or music by default. Use physical actions, expression, staging, short English labels, and sound effects.
+Write a complete, production-ready visual script ready for 1:1 translation into animation code (`script.ts`) or video production — not a narration draft or broad scene summaries.
 
-Exactly n comparison subjects require exactly n distinct visual panels. Keep all n panels visible, their positions stable, and their labels legible throughout. A couple or team can occupy one subject panel. Do not add an extra panel for a title, narrator, reaction shot, or end card. Any opening label or ending message must fit inside the existing composition. Avoid a single full-screen close-up that hides the other subjects.
+- **Format & Duration:** Vertical 9:16 (`1080×1920`, `30fps`). Choose duration from the causal mechanism rather than forcing padding:
+  - **Default (18–30 seconds):** Ideal for tight single-mechanism comparisons (e.g., 15–22s story + optional 3–4s climax hold or closing quote).
+  - **Extended (45–60 seconds):** Use only when multi-stage escalation genuinely requires a full minute without idle loops or filler chores.
+- **Audio Boundaries:** No voiceover, spoken dialogue, or speech-like vocal effects. Use physical SFX and outdoor/room ambience. Soft background music (`BGM`) with dynamic ducking/swell is an explicit per-script option in `CREATIVE DIRECTION` (never forced on or blindly banned).
+- **Panel Count & Stability:** Exactly n comparison subjects require exactly n distinct visual panels. Keep all n panels visible and their positions stable throughout the story. A couple or team can occupy one subject panel. Do not add an extra panel for a title, narrator, or reaction shot, and avoid full-screen close-ups that hide the other subjects. An optional closing quote/lesson overlay may softly dim the existing panels at the end while keeping the final contrast visible behind it.
+- **Reference Integrity:** The user's fire, house-building, brick-wall, money, salary, and boss examples provide inspiration for matched setups, divergent behavior, cumulative consequences, and readable results. Only their captions were retrieved: do not invent their camera work, timing, animation style, sound design, or unseen actions, and do not reproduce their distinctive action sequence and payoff as an original script.
+- **Inherited Principles:** Borrow from `kich-ban-giaosubut` the principle of visible action instead of naming feelings, a planted object or behavior with a later payoff, and a visual plan tied to script segments. Do not import its 12 long-story beats, romance arc, like request, voiceover, or mandatory day counter.
 
-The user's fire, house-building, brick-wall, money, salary, and boss examples provide inspiration for matched setups, divergent behavior, cumulative consequences, and an immediately readable result. Only their captions were retrieved: do not invent their camera work, timing, animation style, sound design, or unseen actions. Do not reproduce their distinctive action sequence and payoff as an original script.
+## Panel geometry & platform safe zones
 
-Borrow from `kich-ban-giaosubut` the principle of visible action instead of naming feelings, a planted object or behavior with a later payoff, and a visual plan tied to script segments. Do not import its 12 long-story beats, romance arc, like request, voiceover, or mandatory day counter. A recurring object is useful only when it supports this comparison.
+Choose panel orientation to serve the action and phone readability, and always reserve **~20–24% top and bottom negative space** clear of Reels/TikTok/Shorts UI overlays:
 
-## Resolve the visual argument first
+- **Wide `n = 2` scenes (2+ characters, horizontal walking, wide workbenches/gardens/rooms):** Default to **stacked horizontal widescreen panels** (e.g., `Top` panel in upper-middle zone `y: ~22–47%`, clean horizontal gap `~3–6%`, `Bottom` panel in lower-middle zone `y: ~50–78%`, left/right margins `~6%`). Avoid cramming wide horizontal action into skinny `49%`-width vertical strips.
+- **Tall/narrow `n = 2` or `n = 3` subjects (stacking towers, vertical gauges, single-person standing routines):** Side-by-side vertical columns inside the vertical safe zone are acceptable when every hand, tool, and progress meter stays readable at phone width.
+- **No harsh full-bleed split** unless explicitly requested by the script's visual style.
 
-Before planning camera moves, continuity inventories, or sound cues, develop a compact causal spine internally:
+## Resolve the visual argument & two-layer contrast first
 
-**Hook → establish the difference → first consequence → accumulating consequences → decisive result → readable final comparison.**
+Before writing beats or sound cues, develop a compact causal spine internally:
 
-Use this as a flexible progression, not a mandatory plot or a fixed beat count. Adapt it to all n subjects. Each panel must develop its case and remain visible; one panel may win decisively. No twist, tradeoff, or balanced conclusion is required.
+**Hook → divergence trigger → first consequence → escalating two-layer contrast → emotional climax hold → ending / optional quote.**
 
-Lock the central behavior or circumstance and the intended consequence. Choose one dominant visual mechanism that carries the argument: something accumulates, drains, blocks, connects, breaks, becomes unstable, or changes access or distance. These are examples, not required metaphors. Supporting actions should reinforce that mechanism instead of starting unrelated mini-tasks.
+Lock the central behavior or circumstance, one dominant visual mechanism, and **two distinct layers of visual contrast** so the result reads immediately on a phone screen:
 
-Develop the consequence appropriate to the idea:
+1. **Layer 1 — Functional Progress Meter:** One large, unmistakable in-world indicator showing mechanical progress (e.g., dry-to-wet soil patches, rising masonry, filling reservoir, growing backlog, clean vs. cluttered desk). Avoid tiny counters or fine details as the sole proof.
+2. **Layer 2 — Living Environmental & Emotional Payoff:** Pair mechanical progress with unmistakable living or human consequences earned by the timeline (via matched time compression or editorial stylization where appropriate):
+   - *Negative panel:* Visible degradation/cost (e.g., unwatered plants withering/drooping, structure leaning, queue overflowing) + clear human climax body language/expression (e.g., slumping shoulders, stopping in exhaustion, a single visible tear).
+   - *Positive panel:* Visible flourishing/reward (e.g., watered plants blooming lushly, completed structure standing warm and solid, light/ambient lift) + clear human climax emotion (e.g., gentle high-five, relaxed posture, shared smile/rest).
 
-- Relationships: visible invitations, responses, attention, support, or withdrawal can make participation meaningful. Do not let a partnership message collapse accidentally into a demonstration that two workers finish faster.
-- Habits, work, or leadership: show decisions altering a bottleneck, error, workload, quality, or ability to finish. A list of different chores is not itself a developing argument.
-- Money or resources: make flows, obligations, losses, or access legible; distinguish the intended behavior from an unexplained starting advantage. Do not rely on arbitrary guaranteed gains.
-- Circumstances or systems: establish the relevant starting difference and show its consequences. Do not falsely credit a resource advantage to mindset or competence.
-- Physical or mechanical comparisons: let the mechanism and its consequences carry the story; do not force interpersonal emotion into them.
+Adapt domain emphasis by relevance (not mandatory ingredients for every topic):
+- **Relationships:** Visible invitations, responses, attention, support, or withdrawal carry the meaning — never let a partnership story collapse into "two workers simply finish faster."
+- **Habits, work, or leadership:** Show decisions altering a bottleneck, error rate, workload, quality, or sustainability.
+- **Money or resources:** Make flows, obligations, losses, or access legible; label illustrative figures as illustrative.
+- **Physical or mechanical comparisons:** Let the mechanism and structural consequence carry the payoff without forcing interpersonal emotion.
 
-These are optional lenses chosen for relevance, not ingredients to insert into every story. Preserve the user's selected premise and intended conclusion.
+Every major beat must add a new choice, reveal an effect, escalate the contrast, or deliver the payoff. Remove repetitions where no visible state changes.
 
-Every major beat must introduce a choice, reveal an effect, increase or clarify the difference, or deliver the payoff. Repeated actions are useful when something visibly changes: effort becomes harder, a queue grows, support compounds, a connection weakens, or the result becomes more consequential. Remove a repetition that merely restates an already understood point.
+## Continuous two-panel storytelling
 
-Keep essential objects few enough to read on a phone. Retain a prop because it establishes the comparison, causes a meaningful change, or pays off later. Do not add objects solely to fill time or create continuity paperwork. Prefer one dominant final contrast to a checklist of several minor differences; small counters, scattered objects, or subtle surface cleanliness should not be the only proof of the result.
+For two-panel scripts, keep both stories developing until the final frame. Stagger choices, actions, reactions, and consequences across the panels so attention naturally moves back and forth without hiding either panel. When one side finishes its task first, continue its earned response or use of the result while the other side's struggle develops; completion must not freeze that side for the rest of the video.
+
+No panel may remain a still image for more than 3 seconds (90 frames at 30fps). Apply this limit to each panel independently, including climax, ending, and quote overlays. Longer beat blocks are allowed only when their internal action timing makes both panels' continued activity explicit. A camera drift, blinking loop, rain, or other decorative motion alone does not satisfy the storytelling requirement.
+
+A visual or emotional "hold" holds the comparison and framing, not a frozen image. Keep story-relevant movement or an evolving reaction visible in both panels through the ending. Do not restart completed work merely to manufacture activity.
 
 ## Internal story review before expansion
 
-Review the causal spine before writing the detailed timeline. Repair failures internally rather than adding an extra approval round or displaying a sample script:
+Review the causal spine internally before writing the script. Repair failures before exporting:
 
 | Check | Question and repair |
 |---|---|
-| New information | What does each major beat add? Combine or remove beats that contribute no new choice, effect, pressure, or result. |
-| Repetition | What visible state changes each time an action repeats? If nothing changes, replace the repetition with a developing consequence. |
-| Causality | Does the ending follow from the central difference? Establish missing causes and remove unexplained advantages or last-minute rescue props. |
-| Readability | Can a viewer read the key actions and final contrast at phone size, without scanning tiny objects or explanatory text? Simplify staging or strengthen the dominant contrast. |
-| Meaning | If the labels were hidden, what message would the events actually demonstrate? Repair an accidental message instead of merely asserting the intended one in the header. |
-| Duration | Is there enough meaningful development for approximately one minute? Develop the selected mechanism rather than padding with chores, identical loops, or long idle holds. |
+| New information | What does each major beat add? Merge or cut beats that add no new choice, pressure, or state change. |
+| Repetition | What visible state changes each time an action repeats? Replace static loops with escalating consequences. |
+| Causality | Does the ending follow directly from the central difference? Establish missing causes and remove unexplained rescue props. |
+| Two-layer readability | Are both Layer 1 (functional meter) and Layer 2 (living/emotional payoff) unmistakable at phone size without tiny text? |
+| Meaning | If all text/labels were hidden, what message do the visuals prove? Fix accidental messages in the staging, not the caption. |
+| Duration fit | Does the runtime match the mechanism with zero padding and a clean 2–4s climax/ending hold? Trim filler or tighten cuts. |
+| Spatial feasibility | Do all characters, props, and arm/tool motions fit cleanly in the chosen panel orientation without crowding or overlap? |
 
-These are editorial checks, not a demand that all subjects behave identically or that every comparison contain emotion. Only after the story works, add timing, sound cues, and necessary production logistics. Keep the internal review out of the exported script; report verification briefly without a lengthy self-assessment.
+Keep this review internal; report verification briefly after export.
 
-## Lock the visual premise
+## Per-video creative direction (never hardcode one preset style)
 
-Before the timeline, provide:
+Always include a `CREATIVE DIRECTION` block tailored to the specific script (ask the user if unspecified and material, otherwise select a clean default matching the topic):
 
-- Working title, idea ID if available, one-sentence message, and intended winner or ranking.
-- Central difference and dominant visual mechanism, stated briefly; make their relationship to the final result clear.
-- Duration, aspect ratio, subject count n, and exact on-screen labels.
-- Numbered panel map P1 through Pn, with relative bounds or proportions, divider placement, and label positions. For example, two equal full-width horizontal bands or two equal vertical columns; choose based on the actions and phone readability rather than a mandatory layout. Three subjects still require three readable panels.
-- Initial positions, character identifiers, essential props, and resource quantities. Keep appearance descriptions simple unless a style is already approved; do not lock a copied creator's visual identity.
-- Shared conditions and the single main difference being demonstrated. If circumstances differ, establish that visibly.
-- Reference access limitations and any meaningful difference from the closest precedent. Do not call the idea currently viral without appropriate evidence.
+- **Art style & palette:** e.g., warm flat editorial vector, muted storybook illustration, crisp monochrome ink, soft pastel.
+- **Canvas & framing:** Background tone, panel corner radius, border/shadow treatment, and inter-panel gap.
+- **Header / Labeling mode:**
+  - *Curiosity-gap single header* (recommended when visual contrast is self-evident — avoids spoiling the twist; specify exact string and style note without forcing any single effect like neon), OR
+  - *Per-panel labels* (best when subjects represent abstract categories like `SPENDS / SAVES / INVESTS`), OR
+  - *No text* (pure visual comparison).
+- **Ending mode:**
+  - *Pure visual hold* (2–4s hold on final contrast), OR
+  - *Closing quote / lesson overlay* (exact quote text, prestigious/verified source or concise takeaway, hold duration, softly dimming existing panels inside center safe zone), OR
+  - *Seamless loop cut*.
+- **BGM mode:** `None (foley + ambience only)` OR `Soft BGM bed + dynamic ducking` (specify mood/instrument, soft bed during SFX, swell point at climax/quote, and fade-out).
 
-## Build a readable 60-second progression
+## Optimal 7-block visual script structure
 
-Use this timing scaffold as a starting point, not a compulsory plot:
+Every completed script (and `.txt` export) follows these 7 clean blocks in order so it translates directly into `script.ts` with minimal rework:
 
-| Window | Purpose |
-|---|---|
-| 00:00–00:03 | An immediate visual hook and readable subject labels; no logo intro. |
-| 00:03–00:10 | Establish the central difference and only the conditions needed to understand it. |
-| 00:10–00:23 | Show the first consequence of differing behavior or circumstances. |
-| 00:23–00:39 | Develop consequences: change the state, raise pressure, or make the difference more consequential. |
-| 00:39–00:52 | Decisive consequence that makes the difference unmistakable. |
-| 00:52–01:00 | Show and hold the result long enough to compare; optional short closing label or earned visual loop. |
+### 1. HEADER & FORMAT
+- Working title, idea ID/slug, version, canvas (`1080×1920`, `9:16`), `fps` (`30`), total duration & total frame count (broken down as story runtime + ending/quote hold), subject count `n`, panel count `n`, and platform safe zones.
 
-Choose action intervals from the causal progression, then fit the overall minute. Do not create rows to satisfy a target row count, or distribute a list of tasks across the time windows. Specify sub-actions inside a longer row only where needed. Compress routine logistics and spend time where choices and consequences become legible. A one-minute script needs developing consequences, not padding, identical loops, or a large empty hold. A clear winner is sufficient; neither a twist nor balance is required.
+### 2. CREATIVE DIRECTION
+- Art direction & lighting/palette, canvas background & panel framing, Header / Labeling mode (exact on-screen strings), Ending mode (exact closing quote/citation if used), and BGM mode.
 
-## A. Timed visual script
+### 3. PREMISE & TWO-LAYER CONTRAST
+- One-sentence premise and core message, intended winner/ranking, identical starting conditions, exact divergence trigger (`00:00–00:02`), dominant visual mechanism, **Layer 1 (Functional Progress Meter)**, and **Layer 2 (Living Environmental & Emotional Payoff)**.
 
-Use one timeline table with columns:
+### 4. SPATIAL STAGE MAP, CAST & PHYSICS RULES
+- Camera perspective (identical across panels) and exact panel geometry (`P1..Pn` bounds and gap).
+- **Spatial Stage Map:** Explicit zones (`Far Left`, `Center-Back`, `Center-Foreground`, `Back Right`, etc.) for every prop and character anchor so depth sorting and limb/tool reach are unambiguous.
+- **Cast & Prop Roster:** Stable character IDs (`M`, `W`, etc.) with distinct silhouettes/color coding and starting postures; minimal essential prop list with initial states.
+- **Deterministic Physics & Cut Rules:** 2–4 crisp rules (e.g., active-action triggers, stop-taper duration, prop persistence) plus exact synchronized jump-cut timestamps & frame numbers (`00:05 | f150`, etc.) with zero unintended transitions.
 
-`Time in–out | P1 — label | ... | Pn — label | Shared text / framing / transitions | SFX cue IDs`
+### 5. A. TIMED VISUAL SCRIPT
+Contiguous, non-overlapping beats covering `00:00` through the final second. Each beat includes:
+- Beat number, `Time in–out`, and exact `30fps` frame range (`f0–f60`), plus cut type (`Continuous` or `HARD JUMP CUT` on exact synchronized frame).
+- Explicit entry for every panel `P1` through `Pn`: concrete physical action (who moves, toward what, with which object), **Layer 1 progress state**, and **Layer 2 living/emotional state** (visible posture, gaze, expression — never abstract "feels sad").
+- `TEXT / FRAMING`: Exact on-screen text strings (if any change), transitions, and visual focus priorities.
+- `SFX`: Matching cue IDs (`S01`, `S02`, ...).
+- Include dedicated **Emotional Climax Hold** and **Ending / Optional Quote** beats, with explicit continuing action or evolving reactions in every panel; a hold must not freeze either story or exceed the 3-second still-image limit.
 
-- Cover 00:00 through 01:00 with contiguous non-overlapping intervals. Each row begins where the previous one ends. If another duration was requested, cover exactly that duration instead.
-- Every row specifies each panel's visible state and action. A meaningful hold must describe the held pose and ongoing state; never leave a cell blank or use only "same."
-- Describe physical action: who moves, toward what, with which object, and what changes. Replace "feels defeated" with visible posture, gaze, and action. Record key entry/exit positions and object transfers where necessary to reproduce the scene.
-- Keep corresponding stages readable across panels. Offset important actions slightly when simultaneous details would compete for attention, without hiding or removing a panel.
-- State each on-screen text string exactly, its panel, and when it changes. Use subject labels and essential quantities rather than subtitles, paragraphs, or speech bubbles explaining the lesson.
-- Describe any camera change as a crop or move within its panel. Keep dividers, panel identities, and comparison scale consistent.
-- Establish tools before use and account for consumed, moved, broken, earned, or accumulated objects. Symbolic visual metaphors may simplify reality but must follow their own established rules.
-- Make the ending visibly demonstrate the intended outcome. Do not substitute an unearned trophy, green glow, or written moral for the consequence.
-- Make the main final difference readable at a glance in the full phone composition. Small numerical differences or secondary details may support it, but should not carry the entire payoff.
+### 6. B. AUDIO & MUSIC CUE SHEET
+- Numbered cues `S01` through `SNN` covering ambient beds and physical one-shot SFX, each with:
+  - `Cue ID | Start–End (Frames)`
+  - `SOURCE` (`P1`, `P2`, or `Shared`)
+  - `SOUND / SYNC` (identifiable foley event and exact contact/action timestamp)
+  - `MIX` (foreground/background priority, overlap/ducking notes, mono-readability)
+- Optional **`BGM`** block (when enabled in `CREATIVE DIRECTION`): mood/instrument, soft bed level under active SFX, climax lift window, swell window (e.g., on closing quote), and fade-out window.
+- Always state that audio assets are specified only (not generated, downloaded, or licensed by the script).
 
-## B. Sound-effects cue sheet
-
-Provide a separate table:
-
-`Cue ID | Start | End/duration | Panel/source | Sound/action sync | Relative level and overlap notes`
-
-Use identifiable effects such as footsteps, scraping, brick contact, tool clicks, paper rustles, coin drops, machinery, wind, water, impact, or a short nonverbal success chime. Specify the event each cue lands on and whether it repeats or loops. Sound reinforces an action; viewers must understand the comparison without it.
-
-- Include useful ambient beds with explicit start/end times, and silence or reduced ambience where it improves a payoff.
-- Mark foreground versus background cues. Prevent competing panel effects from masking the important action; lower or stagger secondary cues.
-- If spatial placement helps, tie it to the actual layout. Do not assume vertically stacked panels map to left/right speakers. The mix must remain understandable in mono.
-- No spoken words, synthetic narration, dialogue, singing, or music unless the user later changes the scope. Nonverbal character meaning should be conveyed visually rather than relying on vocal reactions.
-- Describe needed assets; do not claim they were generated, licensed, or attached. No sound downloads or generation are included in writing the script.
-
-## C. Visual production plan
-
-Provide a compact checklist tied to timeline rows:
-
-Include only details essential to executing the resolved story. Track causal props carefully without specifying every incidental tool transfer, mug position, or cleanup step when it contributes nothing to comprehension. Production detail must support the visual argument rather than bury it.
-
-- Character and prop list with stable IDs, initial states, and important state changes.
-- Per-panel backgrounds, labels, quantities/counters, and final states.
-- Key poses or keyframes for setup, first divergence, decisive consequence, and final comparison.
-- Transitions, essential effect cues, and phone-readability concerns.
-- Any factual assumptions needing verification; separate illustrative money outcomes from real financial predictions.
-
-Do not produce renderer-specific instructions or claim compatibility with an existing video tool without verifying its capabilities under a separate production request.
+### 7. C. CONTINUITY, KEY-FRAME QA & LIMITS
+- **Final State Summary:** Exact end-state counts/conditions for every panel (`P1..Pn`) and every persistent prop.
+- **Key-Frame QA Targets:** Exactly **3 target frames** (`Time | Frame`) to render as still images and visually inspect before full export:
+  1. *Mid-Action Frame* (verify prop/limb reach, tool grip, and readability),
+  2. *Emotional Climax Frame* (verify Layer 1 + Layer 2 contrast, expression clarity, idle prop clearance, and character spacing),
+  3. *Ending / Quote Frame* (verify safe-zone margins, dim/contrast balance, and typography legibility).
+- **Reference & Delivery Limits:** Honest disclosure of research/footage limits, time-compression/illustrative assumptions, and scope boundary (script deliverable only).
 
 ## Required text-file delivery
 
-Export the completed script as a single UTF-8 plain-text file. Include the premise header and all three sections: A. Timed visual script, B. Sound-effects cue sheet, and C. Visual production plan. Do not deliver only a chat response or a Markdown file when file creation is available and authorized.
+Export the completed script as a single UTF-8 plain-text `.txt` file containing all 7 blocks in order. Do not deliver only a chat response or a Markdown file when file creation is available and authorized.
 
 Use the user's specified location. Otherwise save within the connected workspace as `projects/<slug>/01-VISUAL-SCRIPT-<slug>.txt`, where slug is a short lowercase hyphenated title. For revisions, use `-v2`, `-v3`, etc. rather than overwriting an existing file without approval. Do not create empty project folders during idea-only requests.
 
-The timeline and cue-sheet tables above define the required fields. Serialize them as labeled blocks in the text file so long panel descriptions remain readable in a basic text editor. Use ordinary headings and blank lines, with no Markdown tables, code fences, or formatting syntax. For example:
+Serialize all sections as clean labeled blocks with ordinary headings and blank lines — **no Markdown tables, code fences, or formatting syntax** — so the file stays readable in any plain-text editor:
 
 ```text
-BEAT 01 | 00:00-00:03
-P1 - [exact subject label]: [visible action and state]
-P2 - [exact subject label]: [visible action and state]
-TEXT / FRAMING: [exact strings, positions, and transitions]
-SFX: S01
+BEAT 01 | 00:00-00:02 (f0-f60) | Continuous
+P1: [concrete action, Layer 1 progress state, Layer 2 living/emotional state]
+P2: [concrete action, Layer 1 progress state, Layer 2 living/emotional state]
+TEXT / FRAMING: [exact strings, safe-zone placement, or cut note]
+SFX: S01, S02
 
-S01 | 00:00-00:03
-SOURCE: [panel or shared ambience]
-SOUND / SYNC: [effect and action it follows]
-MIX: [foreground/background and overlap notes]
+S01 | 00:00-00:22 (f0-f660)
+SOURCE: Shared ambience
+SOUND / SYNC: [ambient texture and any volume shift]
+MIX: [low background bed, fade-out timing]
+
+BGM | 00:00-00:22 (f0-f660)
+MOOD / INSTRUMENT: [optional mood and instrumentation]
+DYNAMIC MIX: [soft ducked bed under SFX -> climax lift -> swell on quote -> fade-out]
 ```
 
-This is a format example, not finished script content: replace all bracketed fields, include P1 through Pn in every beat, and include every actual cue. Use stable beat numbers and cue IDs throughout the file. Never create voiceover files. No separate Markdown files or publishing package are required. Do not mark the video produced merely because its script is complete.
+This is a format example, not finished content: replace all bracketed fields, include `P1` through `Pn` in every beat, and include every actual cue. Never create voiceover files. Do not mark the video produced merely because its script is complete.
 
 Read back the saved file to verify content and encoding, then provide a short summary and a clickable link using its absolute path. Do not paste the entire script into chat unless requested. If export cannot be completed, disclose that and provide the plain text in chat; never claim an unsaved file exists.
 
+## Light review after drafting
+
+After the complete script is built, make one light review pass before final export and delivery. This supplements the earlier causal-spine review; it is not a new production or approval stage.
+
+- Read both panel timelines through the final frame: each story must keep developing, with staggered points of interest that invite comparison rather than leaving one panel idle.
+- Check each panel independently for still images longer than 3 seconds (90 frames at 30fps), including ending holds and quote overlays. Specify internal action times where a longer beat would otherwise conceal an idle stretch.
+- Check cause and effect, prop/character continuity, readable final contrast, contiguous timestamps/frame ranges, and alignment of the referenced audio cues.
+- Repair problems in the draft, recheck the affected beats, and report the review result briefly with delivery. Do not output a lengthy audit, request an extra approval, or claim rendered-frame or listening tests were performed.
+
 ## Verify before delivery
 
-- Add up timeline intervals: total 60 seconds by default, no gaps or overlapping main rows.
-- Count n subjects, n panels, and n populated panel cells per row; maintain the mapping throughout.
-- Each claimed consequence follows visible setup and action; a clear winner is allowed.
-- The new-information, repetition, causality, readability, meaning, and duration checks pass. The middle develops consequences; the ending visibly delivers the intended message instead of merely showing that one side completed more tasks.
-- Track key props and quantities through every relevant state change.
-- Check every script SFX ID exists in the cue sheet and every cue matches a visible event or identified ambience. Cues remain within video bounds.
-- No voiceover, dialogue, speech-like effects, or unrequested music; no long explanatory text.
-- Check a muted mental playback: viewers should understand the contrast and ending from visuals alone.
-- Confirm no unobserved reference details, unsupported trend claims, or copied action sequence were presented as fact or original work.
-- Read back the `.txt` export: verify all sections, every panel and beat, cue references, English labels, and any non-ASCII characters survived intact. No placeholder fields or Markdown table syntax remain.
+- Add up timeline intervals and 30fps frame ranges: contiguous from `00:00` (`f0`) to target end, zero gaps or overlaps.
+- Confirm `n` subjects = `n` panels, every beat populates all `n` panels, and panel geometry respects ~20–24% top/bottom platform safe zones.
+- Confirm `CREATIVE DIRECTION` is explicitly filled (no hidden style assumptions) and matches user preferences.
+- Confirm both **Layer 1 (functional meter)** and **Layer 2 (living environmental & emotional payoff)** are present and unmistakable in muted playback at phone size.
+- Confirm `SPATIAL STAGE MAP` places every character and prop clearly without unexplained teleports, crowding, or broken cause-and-effect.
+- Confirm every beat SFX ID exists in Section B, every cue stays within video bounds, and optional BGM ducking/swell aligns with the climax/ending.
+- Confirm 3 exact `KEY-FRAME QA TARGETS` are listed in Section C.
+- Confirm no unobserved reference details, unsupported trend claims, or copied action sequences were presented as fact or original work.
+- Read back the `.txt` export: verify all 7 blocks, UTF-8 encoding, clean plain text (no Markdown tables or placeholder brackets).
 
 Report these checks as script review, not as a rendered-video or listening test. Rendering, animation, audio creation, and video export are outside this skill; text-file export is part of script delivery.
